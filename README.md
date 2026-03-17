@@ -3,6 +3,9 @@
 ## Project Description
 This project focuses on implementing VLAN segmentation and inter-VLAN routing using a FortiGate firewall. The goal is to simulate an enterprise network with secure communication between different VLANs.
 
+## Project Information
+This project was developed as part of the Fortinet Cybersecurity Engineer track in the Digital Egypt Pioneers Initiative (DEPI).
+
 ## My Role
 collaborated with the team in implementing network security policies using FortiGate.
 Key contributions:
